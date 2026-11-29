@@ -1789,7 +1789,7 @@ arch.getPC().read();assertEquals(13, arch.getExtbus1().get());
 		
 		
 		
-		arch.getMemory().getDataList()[32]=3;
+		arch.getMemory().getDataList()[32]=5;
 		
 		
 		//making PC points to position 30
@@ -1799,7 +1799,7 @@ arch.getPC().read();assertEquals(13, arch.getExtbus1().get());
 		
 		// 32 tem 3
 		arch.getExtbus1().put(20);
-		arch.getRegistersList().get(3).store(); //RPG3 has 20
+		arch.getRegistersList().get(5).store(); //RPG3 has 20
 	
 		
 		//executing the command move REG1 REG0.
@@ -1812,7 +1812,7 @@ arch.getPC().read();assertEquals(13, arch.getExtbus1().get());
 		arch.getMemory().read();
 		assertEquals(100, arch.getExtbus1().get());
 		
-		arch.getRegistersList().get(3).read();
+		arch.getRegistersList().get(5).read();
 		assertEquals(100, arch.getExtbus1().get());
 		
 		
@@ -2104,7 +2104,7 @@ arch.getPC().read();assertEquals(13, arch.getExtbus1().get());
 		assertTrue("read".equals(commands.get(5)));
 		assertTrue("store".equals(commands.get(6)));
 		assertTrue("ldi".equals(commands.get(7)));
-		assertTrue("inc".equals(commands.get(8)));
+		assertTrue("incDefault".equals(commands.get(8)));
 		assertTrue("moveRegReg".equals(commands.get(9)));
 		assertTrue("addRegReg".equals(commands.get(10)));
 		assertTrue("addMemReg".equals(commands.get(11)));

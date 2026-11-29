@@ -3,10 +3,10 @@ b
 c
 ldi 90
 store a
-move a %RPG1
+move a %RPG0
 ldi 20
 store b
-move b %RPG0
+move b %RPG1
 add %RPG1 %RPG0
 move %RPG0 c
 read c

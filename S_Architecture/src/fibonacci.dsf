@@ -19,5 +19,3 @@ read c
 store a
 move valor %RPG0
 jlw %RPG1 %RPG0 laco
-
-
