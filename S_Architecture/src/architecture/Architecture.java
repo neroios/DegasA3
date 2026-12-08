@@ -1507,7 +1507,7 @@ public class Architecture {
         halt = true;
         break;
     }
-    if (!simulation)
+    if (simulation)
       simulationDecodeExecuteAfter();
   }
 
