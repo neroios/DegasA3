@@ -1,0 +1,48 @@
+a
+b
+primeiro
+segundo
+resto
+res
+ldi 48
+store a
+store primeiro
+ldi 18
+store b
+store segundo
+ldi 0
+store res
+sub primeiro
+jz fim
+ldi 0
+sub segundo
+jz fim
+euclides:
+ldi 0
+sub b
+jz calcular_mmc
+calcular_resto:
+read a
+sub b
+jn trocar
+store a
+jmp calcular_resto
+trocar:
+read a
+store resto
+read b
+store a
+read resto
+store b
+jmp euclides
+calcular_mmc:
+read primeiro
+sub a
+jn fim
+store primeiro
+read res
+add segundo
+store res
+jmp calcular_mmc
+fim:
+read res
