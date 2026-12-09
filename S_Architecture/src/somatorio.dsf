@@ -1,0 +1,13 @@
+res
+move 1 %RPG1
+move 3 %RPG2
+move 0 %RPG0
+
+loop: 
+add %RPG1 %RPG0
+inc %RPG1
+jlw %RPG2 %RPG1 fim
+jmp loop
+
+fim:
+move %RPG0 res
