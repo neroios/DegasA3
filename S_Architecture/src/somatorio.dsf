@@ -1,0 +1,10 @@
+move 0 %ra
+move 1 %rb
+move 5 %rc
+
+loop: jlw %rc %rb fim
+add %rb %ra
+inc %rb
+jmp loop
+
+fim: move %ra RES
