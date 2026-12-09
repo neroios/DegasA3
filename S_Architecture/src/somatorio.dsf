@@ -11,3 +11,4 @@ jmp loop
 
 fim:
 move %RPG0 res
+read res
