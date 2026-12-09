@@ -1,0 +1,29 @@
+a
+b
+resto
+res
+ldi 48
+store a
+ldi 18
+store b
+euclides:
+ldi 0
+sub b
+jz fim
+calcular_resto:
+read a
+sub b
+jn trocar
+store a
+jmp calcular_resto
+trocar:
+read a
+store resto
+read b
+store a
+read resto
+store b
+jmp euclides
+fim:
+read a
+store res
